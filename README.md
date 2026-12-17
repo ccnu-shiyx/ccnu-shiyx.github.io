@@ -1,6 +1,6 @@
 # Yuxuan Shi · 史宇轩
 
-[English](https://hammill1991.github.io/) · [中文](https://hammill1991.github.io/zh.html) · [华中师范大学教师主页](https://faculty.ccnu.edu.cn/shiyuxuan/zh_CN/index.htm)
+[English](https://ccnu-shiyx.github.io/) · [中文](https://ccnu-shiyx.github.io/zh.html) · [华中师范大学教师主页](https://faculty.ccnu.edu.cn/shiyuxuan/zh_CN/index.htm)
 
 ## 维护主页
 
